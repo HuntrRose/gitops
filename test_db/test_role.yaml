@@ -1,0 +1,18 @@
+apiVersion: postgresql.cnpg.io/v1
+kind: DatabaseRole
+metadata:
+  name: role-dante
+  namespace: cnpg-system
+spec:
+  cluster:
+    name: cluster-example
+  name: dante
+  comment: "Dante Alighieri"
+  login: true
+  superuser: false
+  createdb: true
+  databaseRoleReclaimPolicy: delete
+  inRoles:
+    - pg_monitor
+  passwordSecret:
+    name: cluster-example-dante
