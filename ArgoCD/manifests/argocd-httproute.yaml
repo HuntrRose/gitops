@@ -61,6 +61,6 @@ spec:
             type: PathPrefix
             value: /
       backendRefs:
-        - name: argocd-server
-          #         namespace: argocd
-          port: 80
+        #- name: argocd-server
+        #         namespace: argocd
+        #port: 80
