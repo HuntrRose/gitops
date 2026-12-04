@@ -10,11 +10,11 @@ spec:
       name: account-key
     solvers:
       - http01:
-        gatewayHTTPRoute:
-          parentRefs:
-            - name: gw-external
-              namespace: gateway
-              kind: Gateway
-            - name: gw-internal
-              namespace: gateway
-              kind: Gateway
+          gatewayHTTPRoute:
+            parentRefs:
+              - name: gw-external
+                namespace: gateway
+                kind: Gateway
+              - name: gw-internal
+                namespace: gateway
+                kind: Gateway
